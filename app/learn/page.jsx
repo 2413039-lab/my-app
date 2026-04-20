@@ -2,7 +2,7 @@ export default function LearnPage() {
   return(
     <div>
         <div>
-            <img src="/palatte.svg" alt="design" />
+            <img src="/palette.png" alt="design" />
             <p>design</p>
         </div>
         <div>
