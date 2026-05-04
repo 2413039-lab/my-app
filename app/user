@@ -1,0 +1,9 @@
+export default function learnpge(){
+    return(
+        <section classname="h-screen white-200 text-blank"
+        <div classname="bg-black h-96 w-80 rounded-3x1"
+        
+        <img src="/x.svg alt"
+        "
+    )
+}
